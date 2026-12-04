@@ -4,7 +4,7 @@ const PORT = 3000;
 
 const data = {
   nombre: 'Samuel Alejandro Pajoc Raymundo',
-  cancion_favorita: 'Television Rules the Nation - Daft Punk'
+  Album_favorito: 'Homework - Daft Punk'
 };
 
 const server = http.createServer((req, res) => {
